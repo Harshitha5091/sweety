@@ -165,13 +165,17 @@ npm run build
 ---
 
 ## Screenshots
+## Application Screenshots
 
-> Add your screenshots or screen recording link here before submitting:
-> - Login / Sign up page
-> - Readings dashboard (with reading form, daily summary, and history table)
-> - Reports page (Daily, Month-to-date, Monthly cards + Recharts trend chart)
+### Login Page
+![Login](screenshots/login.png)
 
----
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Reports
+![Reports](screenshots/reports.png)
+
 
 ## Notes (Assumptions & Future Improvements)
 
