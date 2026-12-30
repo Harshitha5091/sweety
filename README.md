@@ -168,13 +168,14 @@ npm run build
 ## Application Screenshots
 
 ### Login Page
-![Login](screenshots/login.png)
+![Login Page](login.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](Dashboard.png)
 
 ### Reports
-![Reports](screenshots/reports.png)
+![Reports](Reports.png)
+
 
 
 ## Notes (Assumptions & Future Improvements)
