@@ -68,7 +68,7 @@ export function RegisterPage() {
               id="register-name"
               type="text"
               autoComplete="name"
-              placeholder="Aarav Sharma"
+              placeholder="Harshitha"
               value={name}
               onChange={(e) => setName(e.target.value)}
             />

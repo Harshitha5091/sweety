@@ -6,7 +6,7 @@ import { getPool } from './pool.js';
 import { getTodayDateString, getPreviousMonthRange } from '../utils/dates.js';
 
 export const DEMO_USER = {
-  name: 'Aarav Sharma',
+  name: 'Harshitha',
   email: 'demo@sweety.app',
   password: 'Password123!',
 };
